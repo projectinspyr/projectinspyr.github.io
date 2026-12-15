@@ -125,7 +125,7 @@ export default config({
         categories: fields.array(
           fields.object({
             name: required("Category"),
-            vke: required("Who it covers at VKE"),
+            ib: required("Who it covers at IB schools"),
             others: required("Who it covers at other schools"),
           }),
           { label: "Age groups", itemLabel: (props) => props.fields.name.value || "Category" },

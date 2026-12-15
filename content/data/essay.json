@@ -7,16 +7,16 @@
   },
   "eyebrow": "Essay competition",
   "title": "Pick a prompt. Make it [[yours]].",
-  "intro": "Submissions opening soon. Open to students from grade 7 to 12, in a Junior and a Senior category. Choose one of seven prompts on climate and sustainability, then submit the essay with the form for your school.",
+  "intro": "Registrations open now. Submit your essay by 7th January. Open to students from grade 7 to 12, in a Junior and a Senior category. Choose one of seven prompts on climate and sustainability, then submit the essay with the form for your school.",
   "categories": [
     {
       "name": "Junior",
-      "vke": "MYP 2, 3 or 4",
+      "ib": "MYP 2, 3 or 4",
       "others": "7th, 8th, or 9th grade"
     },
     {
       "name": "Senior",
-      "vke": "MYP 5, DP 1 or 2",
+      "ib": "MYP 5, DP 1 or 2",
       "others": "10th, 11th, or 12th grade"
     }
   ],
@@ -54,11 +54,11 @@
   "rules": "I will ensure that my essay is entirely my original work and will not plagiarize or use AI tools to generate its content. I will express my own thoughts, opinions and arguments honestly, acknowledge all external sources used, and ensure that no facts or statistics are fabricated. I will complete the essay independently without any unauthorized and/or external assistance. I understand that any violation of these conditions may result in my disqualification from the competition.",
   "signups": [
     {
-      "label": "Submit: VKE students",
+      "label": "Submit: IB students",
       "href": "https://tally.so/r/7XqjEz"
     },
     {
-      "label": "Submit: non-VKE students",
+      "label": "Submit: non-IB students",
       "href": "https://tally.so/r/Dq25eX"
     }
   ]

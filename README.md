@@ -144,7 +144,7 @@ Forms are protected by zod validation (in the browser and again on the server), 
 These were decided without explicit answers and are easy to change:
 
 - **Logo:** cut from the supplied image (`public/brand/logo.png`).
-- **Pinned announcement:** names the essay competition with details marked TBA (editor → Bulletin board).
+- **Pinned announcement:** names the essay competition, registrations open and the 7th January deadline (editor → Bulletin board).
 - **Domain:** none yet. URLs fall back to the Vercel production URL.
 - **YouTube:** no channel yet, so YouTube links are hidden.
 - **Tagline stand-in:** "We show up. Then we tell the story." (two alternatives listed in the editor under Site settings).

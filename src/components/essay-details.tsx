@@ -20,8 +20,8 @@ export function EssayDetails() {
               <h3 className="text-[clamp(2rem,4vw,2.75rem)] leading-none">{c.name}</h3>
               <dl className="mt-5 space-y-4">
                 <div>
-                  <dt className="font-marker text-sm text-signal-ink">VKE</dt>
-                  <dd className="mt-1 text-[1.05rem] leading-relaxed">{c.vke}</dd>
+                  <dt className="font-marker text-sm text-signal-ink">IB</dt>
+                  <dd className="mt-1 text-[1.05rem] leading-relaxed">{c.ib}</dd>
                 </div>
                 <div>
                   <dt className="font-marker text-sm text-signal-ink">Other schools</dt>

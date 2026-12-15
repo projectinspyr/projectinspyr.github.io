@@ -4,7 +4,7 @@
  */
 import data from "./data/essay.json";
 
-export type EssayCategory = { name: string; vke: string; others: string };
+export type EssayCategory = { name: string; ib: string; others: string };
 export type EssayPrompt = { title: string; question: string };
 export type EssayLink = { label: string; href: string };
 
