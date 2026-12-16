@@ -97,7 +97,7 @@ export default config({
             title: text("Headline", "Shown in capitals."),
             line: text("Second line", "Shown as you type it."),
           },
-          { label: "News flash (under the board)" },
+          { label: "News flash (above the posters)" },
         ),
         slides: fields.array(
           fields.object({

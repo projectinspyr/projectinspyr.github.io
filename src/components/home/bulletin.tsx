@@ -6,6 +6,7 @@ import { PushPin } from "../ui/doodles";
 import { Rich } from "../ui/rich";
 import { Container } from "../ui/section";
 import { BulletinSlides } from "./bulletin-slides";
+import { NewsFlash } from "./news-flash";
 
 const linkClass =
   "whitespace-nowrap font-semibold text-signal-deep underline decoration-2 underline-offset-[3px] transition-colors hover:text-ink";
@@ -92,6 +93,8 @@ export function Bulletin() {
           </div>
         </div>
       </section>
+
+      <NewsFlash />
 
       <section aria-label="Bulletin board posters" className="bg-navy-800 px-4 pb-16 pt-14 sm:px-6">
         <Container className="max-w-5xl px-0 sm:px-0 lg:px-0">

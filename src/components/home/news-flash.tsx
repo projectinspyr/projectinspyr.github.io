@@ -3,7 +3,7 @@ import { essay } from "@content/essay";
 import { ButtonLink } from "../ui/button";
 import { Marquee } from "./marquee";
 
-/** A temporary flash under the bulletin board. Switched off in /keystatic (Bulletin board). */
+/** A temporary flash between the pinned note and the posters. Switched off in /keystatic (Bulletin board). */
 export function NewsFlash() {
   if (!newsFlash) return null;
 
@@ -12,7 +12,7 @@ export function NewsFlash() {
   return (
     <section aria-labelledby="news-flash-title" className="relative">
       <div aria-hidden>
-        <Marquee items={ticker} />
+        <Marquee items={ticker} tone="red" />
       </div>
 
       <div className="relative isolate overflow-hidden bg-signal px-4 pb-20 pt-10 sm:px-6">

@@ -33,7 +33,7 @@ export const pinned: Announcement | null = data.showPinned ? toAnnouncement(data
 /** Shown on the note when nothing is pinned. */
 export const nothingPinned: Announcement = toAnnouncement(data.nothingPinned);
 
-/** The temporary flash under the board; null once it is switched off. */
+/** The temporary flash above the posters; null once it is switched off. */
 export const newsFlash = data.newsFlash.show ? data.newsFlash : null;
 
 export const slides: BulletinSlide[] = (data.slides as Array<{ image: string | null; alt: string; href: string }>).map((s) => ({
