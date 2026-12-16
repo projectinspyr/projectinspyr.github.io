@@ -10,6 +10,7 @@ import { ImpactStrip } from "@/components/home/impact";
 import { Intro } from "@/components/home/intro";
 import { Manifesto } from "@/components/home/manifesto";
 import { Marquee } from "@/components/home/marquee";
+import { NewsFlash } from "@/components/home/news-flash";
 import { PartnerStrip } from "@/components/home/partner-strip";
 import { Reels } from "@/components/home/reels";
 import { WhatWeDo } from "@/components/home/what-we-do";
@@ -26,6 +27,7 @@ export default function HomePage() {
   return (
     <>
       <Bulletin />
+      <NewsFlash />
       <Intro />
       <Marquee items={home.marquee} />
       <BridgePanel />

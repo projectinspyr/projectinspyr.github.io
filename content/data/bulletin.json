@@ -35,6 +35,11 @@
       }
     ]
   },
+  "newsFlash": {
+    "show": true,
+    "title": "Be a part of the change:",
+    "line": "Write for Project INSPYR"
+  },
   "slides": [
     {
       "image": "/board/slides/0/image.jpeg"

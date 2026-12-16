@@ -38,7 +38,7 @@ The team edits the site at **https://project-inspyr.vercel.app/keystatic**. Sign
 
 | In the editor | What it controls |
 | --- | --- |
-| **Bulletin board** | The pinned note on the yellow wall (headline, text, buttons) and the posters in the slider. Upload posters here. |
+| **Bulletin board** | The pinned note on the yellow wall (headline, text, buttons) the posters in the slider, and the news flash under them. Upload posters here. |
 | **Pages** | Every word on Home, About, Partners, Contact, Privacy and the 404 page |
 | **Lists → FAQs** | Questions on About and Partners |
 | **Lists → Reels** | Featured reels, and the switch that shows or hides the reels section |

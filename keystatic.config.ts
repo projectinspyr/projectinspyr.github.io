@@ -91,6 +91,14 @@ export default config({
         }),
         pinned: note("Pinned announcement"),
         nothingPinned: note("“Nothing pinned” note"),
+        newsFlash: fields.object(
+          {
+            show: fields.checkbox({ label: "Show the news flash", defaultValue: true }),
+            title: text("Headline", "Shown in capitals."),
+            line: text("Second line", "Shown as you type it."),
+          },
+          { label: "News flash (under the board)" },
+        ),
         slides: fields.array(
           fields.object({
             image: fields.file({
