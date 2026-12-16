@@ -237,6 +237,38 @@
   }
 }
 
+/* ───────────── News flash ───────────── */
+.sunburst {
+  background: repeating-conic-gradient(rgb(255 209 0 / 0.55) 0deg 7.5deg, transparent 7.5deg 15deg);
+  translate: -50% -50%;
+  animation: sunburst-turn 40s linear infinite;
+}
+
+@keyframes sunburst-turn {
+  to {
+    rotate: 1turn;
+  }
+}
+
+.starburst {
+  clip-path: polygon(
+    50% 0%, 58% 17%, 73% 5%, 74% 23%, 93% 18%, 85% 35%, 100% 44%, 86% 54%, 97% 71%, 79% 71%,
+    82% 92%, 65% 80%, 57% 100%, 47% 83%, 33% 96%, 29% 77%, 9% 84%, 16% 65%, 0% 57%, 14% 46%,
+    2% 29%, 22% 29%, 18% 9%, 37% 19%
+  );
+}
+
+.news-burst {
+  animation: news-throb 1.2s ease-in-out infinite;
+}
+
+@keyframes news-throb {
+  50% {
+    scale: 1.09;
+    rotate: 3deg;
+  }
+}
+
 /* ───────────── Details / FAQ ───────────── */
 details > summary {
   list-style: none;
@@ -273,7 +305,9 @@ details > summary::-webkit-details-marker {
   }
 
   .marquee-track,
-  .sticker {
+  .sticker,
+  .sunburst,
+  .news-burst {
     animation: none;
   }
 }

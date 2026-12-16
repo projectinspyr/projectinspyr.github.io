@@ -1,22 +1,44 @@
 import { newsFlash } from "@content/bulletin";
+import { Marquee } from "./marquee";
 
 /** A temporary flash under the bulletin board. Switched off in /keystatic (Bulletin board). */
 export function NewsFlash() {
   if (!newsFlash) return null;
 
+  const ticker = ["News flash!", newsFlash.line];
+
   return (
-    <section aria-labelledby="news-flash-title" className="border-t-4 border-ink bg-signal px-4 pb-14 pt-16 sm:px-6">
-      <div className="on-paper relative mx-auto max-w-3xl rotate-1 border-4 border-ink bg-paper px-6 pb-9 pt-14 text-center text-ink shadow-comic-lg sm:px-12">
-        <p className="absolute -top-6 left-1/2 flex -translate-x-1/2 -rotate-3 items-center gap-3 whitespace-nowrap border-4 border-ink bg-spark px-5 pb-1 pt-2 font-display text-3xl tracking-[0.08em] shadow-comic">
-          <span aria-hidden className="size-3 rounded-full border-2 border-ink bg-signal motion-safe:animate-pulse" />
-          News flash!
+    <section aria-labelledby="news-flash-title" className="relative">
+      <div aria-hidden>
+        <Marquee items={ticker} />
+      </div>
+
+      <div className="relative isolate overflow-hidden bg-signal px-4 pb-20 pt-10 sm:px-6">
+        <div aria-hidden className="sunburst absolute left-1/2 top-1/2 -z-10 aspect-square w-[max(220vw,90rem)]" />
+
+        <p className="news-burst relative z-10 mx-auto grid aspect-[5/3] w-64 place-items-center sm:w-80">
+          <span aria-hidden className="starburst absolute inset-0 bg-ink" />
+          <span aria-hidden className="starburst absolute inset-2 bg-spark" />
+          <span className="relative -rotate-6 text-center font-display text-5xl leading-[0.85] tracking-[0.04em] text-ink sm:text-6xl">
+            News
+            <br />
+            flash!
+          </span>
         </p>
 
-        <h2 id="news-flash-title" className="text-[clamp(2.25rem,6vw,3.5rem)] uppercase leading-none tracking-[0.03em]">
-          {newsFlash.title}
-        </h2>
+        <div className="on-paper relative mx-auto -mt-4 max-w-4xl -rotate-1 border-4 border-ink bg-paper px-5 pb-10 pt-10 text-center text-ink shadow-comic-lg sm:px-10">
+          <h2 id="news-flash-title" className="text-[clamp(3rem,9vw,5.75rem)] uppercase leading-[0.92] tracking-[0.02em] [text-shadow:4px_4px_0_#ffd100]">
+            {newsFlash.title}
+          </h2>
 
-        <p className="mt-3 text-balance text-xl font-extrabold leading-snug text-signal-ink sm:text-3xl">{newsFlash.line}</p>
+          <p className="mt-6 inline-block rotate-2 text-balance border-4 border-ink bg-signal-deep px-5 py-3 text-2xl font-extrabold leading-tight text-white shadow-comic-md sm:px-8 sm:text-4xl">
+            {newsFlash.line}
+          </p>
+        </div>
+      </div>
+
+      <div aria-hidden>
+        <Marquee items={ticker} />
       </div>
     </section>
   );
