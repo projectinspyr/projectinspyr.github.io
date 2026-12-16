@@ -15,8 +15,8 @@ export function NewsFlash() {
         <Marquee items={ticker} tone="red" />
       </div>
 
-      <div className="relative isolate overflow-hidden bg-signal px-4 pb-20 pt-10 sm:px-6">
-        <div aria-hidden className="sunburst absolute left-1/2 top-1/2 -z-10 aspect-square w-[max(220vw,90rem)]" />
+      <div className="relative isolate overflow-hidden bg-navy-800 px-4 pb-20 pt-10 sm:px-6">
+        <div aria-hidden className="halftone-light absolute inset-0 -z-10 opacity-40" />
 
         <p className="news-burst relative z-10 mx-auto grid aspect-[5/3] w-64 place-items-center sm:w-80">
           <span aria-hidden className="starburst absolute inset-0 bg-ink" />
@@ -28,7 +28,7 @@ export function NewsFlash() {
           </span>
         </p>
 
-        <div className="on-paper relative mx-auto -mt-4 max-w-4xl -rotate-1 border-4 border-ink bg-paper px-5 pb-10 pt-10 text-center text-ink shadow-comic-lg sm:px-10">
+        <div className="on-paper relative mx-auto -mt-4 max-w-4xl -rotate-1 border-4 border-ink bg-paper px-5 pb-10 pt-10 text-center text-ink shadow-comic-red-lg sm:px-10">
           <h2 id="news-flash-title" className="text-[clamp(3rem,9vw,5.75rem)] uppercase leading-[0.92] tracking-[0.02em] [text-shadow:4px_4px_0_#ffd100]">
             {newsFlash.title}
           </h2>
