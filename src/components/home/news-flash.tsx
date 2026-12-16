@@ -1,4 +1,6 @@
 import { newsFlash } from "@content/bulletin";
+import { essay } from "@content/essay";
+import { ButtonLink } from "../ui/button";
 import { Marquee } from "./marquee";
 
 /** A temporary flash under the bulletin board. Switched off in /keystatic (Bulletin board). */
@@ -34,6 +36,14 @@ export function NewsFlash() {
           <p className="mt-6 inline-block rotate-2 text-balance border-4 border-ink bg-signal-deep px-5 py-3 text-2xl font-extrabold leading-tight text-white shadow-comic-md sm:px-8 sm:text-4xl">
             {newsFlash.line}
           </p>
+
+          {essay.show && (
+            <div className="mt-8">
+              <ButtonLink href="/essay-competition" variant="navy">
+                Essay competition
+              </ButtonLink>
+            </div>
+          )}
         </div>
       </div>
 
