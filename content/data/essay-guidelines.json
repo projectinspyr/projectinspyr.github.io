@@ -1,0 +1,84 @@
+{
+  "meta": {
+    "title": "Essay competition guidelines",
+    "description": "Theme, categories, what to write, rules and how to submit for the Project INSPYR essay competition.",
+    "ogTitle": "Essay [[guidelines]]"
+  },
+  "eyebrow": "Essay competition",
+  "title": "Essay [[guidelines]]",
+  "sections": [
+    {
+      "heading": "The competition",
+      "style": "bullets",
+      "body": [],
+      "items": [
+        { "lead": "Theme:", "text": "Sustainability: Questioning Our Green Reality" },
+        { "lead": "Open to:", "text": "students in grades 7–12, anywhere in the world" },
+        { "lead": "Deadline:", "text": "7 January 2027 AOE" },
+        { "lead": "Results announced:", "text": "mid to late January 2027" }
+      ],
+      "after": []
+    },
+    {
+      "heading": "Categories",
+      "style": "bullets",
+      "body": [],
+      "items": [
+        { "lead": "Junior:", "text": "grades 7, 8 and 9 (IB schools: MYP 2, 3 and 4)" },
+        { "lead": "Senior:", "text": "grades 10, 11 and 12 (IB schools: MYP 5, DP 1 and DP 2)" }
+      ],
+      "after": []
+    },
+    {
+      "heading": "What to write",
+      "style": "bullets",
+      "body": [],
+      "items": [
+        { "lead": "", "text": "One argumentative essay of under 800 words." },
+        { "lead": "", "text": "Respond to one of the seven prompts. [The prompts page](/essay-competition#prompts) lists them in full." },
+        { "lead": "", "text": "Take a clear position and defend it. Describing a problem is not enough: the essay must argue a point." }
+      ],
+      "after": []
+    },
+    {
+      "heading": "Rules",
+      "style": "bullets",
+      "body": [],
+      "items": [
+        { "lead": "", "text": "The essay must be entirely the student’s own original work." },
+        { "lead": "", "text": "No AI use of any kind in writing the essay. YEPT, our publishing partner, holds its own writers to the same rule." },
+        { "lead": "", "text": "No plagiarism and no unauthorised outside help." },
+        { "lead": "", "text": "Acknowledge every source. Never make up facts or statistics." },
+        { "lead": "", "text": "Entries that break these rules are disqualified." }
+      ],
+      "after": []
+    },
+    {
+      "heading": "How to submit",
+      "style": "numbered",
+      "body": [],
+      "items": [
+        { "lead": "", "text": "Choose one prompt." },
+        { "lead": "", "text": "Write and proofread the essay." },
+        { "lead": "", "text": "Submit it through the form on the website before the deadline." }
+      ],
+      "after": ["By submitting, students agree to the rules above."]
+    },
+    {
+      "heading": "Tips for a strong argumentative essay",
+      "style": "numbered",
+      "body": [],
+      "items": [
+        { "lead": "Make a clear claim early.", "text": "State your position in the first paragraph, in one sentence the reader can’t miss." },
+        { "lead": "Pick a side you can defend.", "text": "The prompts are built to be debated. A bold, well-supported view beats a safe, vague one." },
+        { "lead": "Back every point with evidence.", "text": "Use data, real examples or credible sources, and explain how each one supports your claim." },
+        { "lead": "Answer the other side.", "text": "Name the strongest counterargument and show why your position still holds." },
+        { "lead": "Go local.", "text": "An example from your own city, school or community makes an argument memorable." },
+        { "lead": "Use your words carefully.", "text": "With 800 words, cut repetition and get to the point fast." },
+        { "lead": "End with impact.", "text": "Close with a call to action or a sharp final thought, not a summary of what you already said." },
+        { "lead": "Cite your sources.", "text": "Any consistent citation style is fine, as long as a reader can find each source." }
+      ],
+      "after": []
+    }
+  ]
+}

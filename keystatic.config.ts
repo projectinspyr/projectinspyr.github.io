@@ -62,6 +62,43 @@ const note = (label: string) =>
 
 const json = { data: "json" } as const;
 
+/** The essay competition's Guidelines and Awards pages share one layout. */
+const essayPage = (label: string, path: `content/data/${string}`) =>
+  singleton({
+    label,
+    path,
+    format: json,
+    schema: {
+      meta,
+      eyebrow: text("Small label"),
+      title: headline(),
+      sections: fields.array(
+        fields.object({
+          heading: required("Heading"),
+          style: fields.select({
+            label: "List style",
+            options: [
+              { label: "Bullet points", value: "bullets" },
+              { label: "Numbered", value: "numbered" },
+              { label: "Side-by-side cards", value: "cards" },
+            ],
+            defaultValue: "bullets",
+          }),
+          body: strings("Paragraphs above the list", "Paragraph", true),
+          items: fields.array(
+            fields.object({
+              lead: text("Bold opening words", "Optional. For cards, this is the card's title."),
+              text: paragraph("Text", "To link words, write [the words](/the-page)."),
+            }),
+            { label: "List", itemLabel: (props) => props.fields.lead.value || props.fields.text.value || "Point" },
+          ),
+          after: strings("Highlighted note below the list", "Note", true),
+        }),
+        { label: "Sections", itemLabel: (props) => props.fields.heading.value || "Section" },
+      ),
+    },
+  });
+
 export default config({
   storage:
     process.env.NEXT_PUBLIC_KEYSTATIC_STORAGE === "local"
@@ -71,7 +108,7 @@ export default config({
   ui: {
     brand: { name: "Project INSPYR" },
     navigation: {
-      "Bulletin board": ["bulletin", "essay"],
+      "Bulletin board": ["bulletin", "essay", "essayGuidelines", "essayAwards"],
       Pages: ["home", "about", "partnersPage", "contact", "privacy", "notFound"],
       Lists: ["faqs", "reels", "partners", "team", "impact"],
       Settings: ["site"],
@@ -150,6 +187,9 @@ export default config({
         ),
       },
     }),
+
+    essayGuidelines: essayPage("Essay guidelines", "content/data/essay-guidelines"),
+    essayAwards: essayPage("Essay awards", "content/data/essay-awards"),
 
     home: singleton({
       label: "Home page",

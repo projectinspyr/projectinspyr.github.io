@@ -32,7 +32,7 @@ export function EssayDetails() {
           ))}
         </div>
 
-        <h3 data-reveal className="mt-20 text-[clamp(2.25rem,4.4vw,3.25rem)] leading-none">
+        <h3 id="prompts" data-reveal className="mt-20 text-[clamp(2.25rem,4.4vw,3.25rem)] leading-none">
           Choose <span className="text-spark">one</span> prompt
         </h3>
         <div className="mt-8 grid gap-6 md:grid-cols-2 lg:grid-cols-3">

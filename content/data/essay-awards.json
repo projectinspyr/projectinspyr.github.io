@@ -1,0 +1,48 @@
+{
+  "meta": {
+    "title": "Essay competition awards",
+    "description": "Prizes, judging and results for the Project INSPYR essay competition. Six winning essays will be published by the Youth Environmental Press Team.",
+    "ogTitle": "Essay [[awards]]"
+  },
+  "eyebrow": "Essay competition",
+  "title": "The [[awards]]",
+  "sections": [
+    {
+      "heading": "Get published by a US climate journalism platform",
+      "style": "bullets",
+      "body": ["Six winning essays will be published by the Youth Environmental Press Team (YEPT), our official media partner. YEPT is a youth climate journalism platform run by Earth Charter Indiana, a US nonprofit. It publishes environmental writing by middle and high school students for readers of their own age and the public. YEPT has a team in the US and an international team, and both are supporting this competition."],
+      "items": [],
+      "after": []
+    },
+    {
+      "heading": "Prizes in each category (Junior and Senior)",
+      "style": "cards",
+      "body": [],
+      "items": [
+        { "lead": "First place", "text": "essay published on the YEPT website, plus a USD 30 writer’s award from YEPT" },
+        { "lead": "Second place", "text": "essay published as a feature on the YEPT website" },
+        { "lead": "Third place", "text": "essay published as a feature on the YEPT website" }
+      ],
+      "after": ["That makes six published essays in total: three Junior and three Senior."]
+    },
+    {
+      "heading": "Judging and results",
+      "style": "bullets",
+      "body": [],
+      "items": [
+        { "lead": "", "text": "Submissions close on 7 January 2027." },
+        { "lead": "", "text": "The Project INSPYR team reviews all entries over about two weeks." },
+        { "lead": "", "text": "Results are announced in mid to late January 2027." },
+        { "lead": "", "text": "The six winning essays are then sent to YEPT for publication." }
+      ],
+      "after": []
+    },
+    {
+      "heading": "The writer’s award",
+      "style": "bullets",
+      "body": ["YEPT provides the USD 30 award to each first-place winner. Project INSPYR will contact the two winners to arrange the award."],
+      "items": [],
+      "after": []
+    }
+  ]
+}
